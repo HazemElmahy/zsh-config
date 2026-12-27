@@ -29,7 +29,10 @@ HISTSIZE=50000
 SAVEHIST=50000
 
 # --- Prompt ------------------------------------------------------------------
-(( $+commands[oh-my-posh] )) && eval "$(oh-my-posh init zsh)"
+# The theme is pinned in prompt.omp.json so every machine looks the same.
+# ${${(%):-%x}:A:h} = the folder this file really lives in (follows the symlink).
+(( $+commands[oh-my-posh] )) &&
+  eval "$(oh-my-posh init zsh --config ${${(%):-%x}:A:h}/prompt.omp.json)"
 
 # --- This machine only -------------------------------------------------------
 [[ -r "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"

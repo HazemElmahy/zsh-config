@@ -25,6 +25,7 @@ The prompt uses icons, so set your terminal to a [Nerd Font](https://www.nerdfon
 |---|---|---|
 | `zshenv` | `~/.zshenv` | PATH and environment variables. Read by every zsh, so it stays tiny. |
 | `zshrc` | `~/.zshrc` | Plugins, history, prompt. Interactive shells only. |
+| `prompt.omp.json` | | The prompt theme (oh-my-posh). Edit it to change colours or segments. |
 | `zshrc.local.example` | `~/.zshrc.local` | Template for settings that belong to one machine. |
 | `install.sh` | | The installer above. |
 
