@@ -1,0 +1,10 @@
+# ~/.zshrc.local -- settings for THIS machine only. Never committed.
+# install.sh copies this file to ~/.zshrc.local the first time it runs.
+# It is sourced at the very end of ~/.zshrc, so it can override anything.
+
+# Private aliases (hosts, keys, work stuff):
+# alias server='ssh -t user@myhost "tmux new -A -s work"'
+
+# Keybindings that depend on the terminal:
+# bindkey '^H' backward-kill-word   # Ctrl+Backspace deletes a word
+# bindkey '^Z' undo                 # Ctrl+Z undoes the last edit
